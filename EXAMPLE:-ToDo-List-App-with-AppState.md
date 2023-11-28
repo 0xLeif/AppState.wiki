@@ -25,7 +25,7 @@ struct TaskListView: View {
 
     var body: some View {
         List {
-            ForEach(tasks.indices, id: \\.self) { index in
+            ForEach(tasks.indices, id: \.self) { index in
                 TaskRowView(task: $tasks[index])
             }
 
