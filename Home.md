@@ -8,7 +8,7 @@ AppState is a Swift Package designed to simplify application state management in
 AppState provides a centralized `Application` class which houses all application-wide data. This singleton instance is easily accessible and observable for reactive changes.
 
 ### State Structs
-AppState includes dedicated struct types for managing state (`State`), stored state (`StoredState`), and dependencies (`Dependency`). These allow encapsulation and broadcasting of value changes within the application's scope.
+AppState includes dedicated struct types for managing state (`State`), stored state (`StoredState`), sync state (`SyncState`), and dependencies (`Dependency`). These allow encapsulation and broadcasting of value changes within the application's scope.
 
 ### Property Wrappers
 AppState uses property wrappers (`AppState`, `StoredState`, `AppDependency`) to elegantly bridge `Application` state with SwiftUI for seamless integration.
