@@ -129,3 +129,11 @@ Unlike `State` and `Dependency`, `StoredState` and `SyncState` require a specifi
 By default, AppState assigns the name value as "App". This feature is particularly beneficial when all the values within a module need to be associated with the module's name, adding an extra layer of security. As a result, accessing these states and dependencies from other modules becomes more complex, thereby enhancing the security of your application data.
 
 Essentially, AppState's storage mechanism provides a unified and systematic method for managing application state, thereby reducing potential errors and enhancing efficiency.
+
+## Just-In-Time Creation of AppState Values
+
+In AppState, all values are created just in time, meaning they are not instantiated until they are accessed for the first time. For `State`, the system will utilize the initial value given when it is fetched for the first time. This approach ensures that AppState only uses resources when necessary, contributing to the efficiency and performance of your application.
+
+For `Dependency`, it will be created when it is first accessed. Later, whenever that `Dependency` is fetched, the system retrieves the previously created instance. Loading a `Dependency` is particularly useful during the initial load of the app. This way, you can ensure that certain dependencies are readily available as soon as your application starts.
+
+This just-in-time creation strategy is one of the features that make AppState an effective and efficient tool for managing application state and dependencies.
